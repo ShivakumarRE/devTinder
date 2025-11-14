@@ -1,0 +1,15 @@
+{
+  "name": "devtender-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node rc/app.js",
+    "dev":"nodemon src/app.js"
+  },
+  "author": "Shivakumar",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
